@@ -33,7 +33,7 @@ BookStack с поддержкой Theme System Modules и активной те�
 Сделайте резервную копию активной темы и базы данных. См. [Applying themes and hacks](https://www.bookstackapp.com/hacks/applying/). Из каталога приложения BookStack от имени пользователя приложения установите ZIP модуля (не автоматически сформированный архив исходников GitHub):
 
 ```sh
-php artisan bookstack:install-module https://github.com/avmaksimov/bookstack-permalinks/releases/latest/download/bookstack-permalinks.zip
+php artisan bookstack:install-module https://github.com/Maxima-Pridex/bookstack-permalinks/releases/latest/download/bookstack-permalinks.zip
 ```
 
 Для LinuxServer.io Docker (уточните имя контейнера и пути):
@@ -78,10 +78,11 @@ docker exec -it -u abc -w /app/www bookstack php artisan bookstack:install-modul
 
 ## Другие модули
 
-- [BookStack DOCX Export](https://github.com/avmaksimov/bookstack-export-docx) — экспорт в Microsoft Word (.docx).
-- [BookStack Export Menu](https://github.com/avmaksimov/bookstack-export-menu) — настройка штатного меню экспорта.
+- [BookStack DOCX Export](https://github.com/Maxima-Pridex/bookstack-export-docx) — Экспорт страниц, глав и книг в Microsoft Word (.docx).
+- [BookStack Export Menu](https://github.com/Maxima-Pridex/bookstack-export-menu) — Персональная настройка штатного меню экспорта: видимость и порядок форматов.
+- [BookStack API Read-only](https://github.com/Maxima-Pridex/bookstack-api-readonly) — Ограничение отдельных API-токенов методами GET и HEAD для интеграций с доступом только на чтение.
 
-Модули могут использоваться независимо.
+Каждый модуль можно установить независимо от остальных.
 
 ## Удаление
 
